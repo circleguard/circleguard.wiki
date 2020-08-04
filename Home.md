@@ -4,19 +4,19 @@ The following is a collection of assorted tips, tricks, and shortcuts.
 
 ## General
 
-- press ctrl + left or ctrl + right to move one tab to the left or right respectively
+- press <kbd>Ctrl</kbd> + <kbd>←</kbd> or <kbd>Ctrl</kbd> + <kbd>→</kbd> to move one tab to the left or right respectively
 
 ## Visualizer
 
 Each action has a hotkey associated with it.
 
-- speed up: up arrow
-- speed down: down arrow
-- next frame: right arrow (also pauses immediately
-- previous frame: left arrow (also pauses immediately)
+- speed up: <kbd>↑</kbd>
+- speed down: <kbd>↓</kbd>
+- next frame: <kbd>→</kbd> (also pauses immediately
+- previous frame: <kbd>←</kbd> (also pauses immediately)
 - pause / resume: space
-- play backwards: ctrl + left arrow (also resumes if paused)
-- play forwards: ctrl + right arrow (also resumes if paused)
+- play backwards: <kbd>Ctrl</kbd> + <kbd>←</kbd> (also resumes if paused)
+- play forwards: <kbd>Ctrl</kbd> + <kbd>→</kbd> (also resumes if paused)
 
 ## Settings
 
