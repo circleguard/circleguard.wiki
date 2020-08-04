@@ -14,7 +14,7 @@ Each action has a hotkey associated with it.
 - speed down: <kbd>↓</kbd>
 - next frame: <kbd>→</kbd> (also pauses immediately
 - previous frame: <kbd>←</kbd> (also pauses immediately)
-- pause / resume: space
+- pause / resume: <kbd>Space</kbd>
 - play backwards: <kbd>Ctrl</kbd> + <kbd>←</kbd> (also resumes if paused)
 - play forwards: <kbd>Ctrl</kbd> + <kbd>→</kbd> (also resumes if paused)
 
