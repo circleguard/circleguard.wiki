@@ -1,6 +1,6 @@
 # Advanced Usage
 
-The following is a collection of assorted tips and shortcuts.
+The following is a collection of assorted tips and shortcuts for using Circleguard.
 
 ## General
 
