@@ -6,9 +6,21 @@ The following is a collection of assorted tips and shortcuts for using Circlegua
 
 - press <kbd>Ctrl</kbd> + <kbd>←</kbd> or <kbd>Ctrl</kbd> + <kbd>→</kbd> to move one tab to the left or right respectively
 
+## Main Tab
+
+Each loadable type has a hotkey which will add a new loadable of that type when pressed.
+
+- Map Replay: <kbd>R</kbd>
+- Local Replay: <kbd>L</kbd>
+- Map: <kbd>M</kbd>
+- User: <kbd>U</kbd>
+- All User Replays on Map: <kbd>A</kbd>
+
+While clicking the checkmark or X next to each loadable will enabled or disable it, you can also shift+click a checkmark to disable all *other* loadables, and keep the one you clicked enabled.
+
 ## Visualizer
 
-Each action has a hotkey associated with it.
+Each button you can press has a hotkey associated with it.
 
 - speed up: <kbd>↑</kbd>
 - speed down: <kbd>↓</kbd>
