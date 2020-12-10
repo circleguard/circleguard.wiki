@@ -16,7 +16,7 @@ Each loadable type has a hotkey which will add a new loadable of that type when 
 - User: <kbd>U</kbd>
 - All User Replays on Map: <kbd>A</kbd>
 
-While clicking the checkmark or X next to each loadable will enabled or disable it, you can also shift+click a checkmark to disable all *other* loadables, and keep the one you clicked enabled.
+While clicking the checkmark or X next to each loadable will enabled or disable it, you can also shift+click the checkmark of an enabled loadable to disable all *other* loadables (and keep the one you clicked enabled), or shift+click the X of a disabled loadable to enable *all* loadables, including the one you clicked.
 
 ## Visualizer
 
