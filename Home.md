@@ -45,4 +45,4 @@ Make sure you click "Sync Settings" (if you do change any values) for the change
 
 ## Mac Users
 
-If you are on macOS, the above hotkeys will still work for you. Simply replace <kbd>Ctrl</kbd> with <kbd>Cmd</kbd>.
+If you are on macOS, all the above hotkeys will still work for you. Simply replace <kbd>Ctrl</kbd> with <kbd>Cmd</kbd>.
