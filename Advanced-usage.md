@@ -20,7 +20,7 @@ While clicking the checkmark or X next to each loadable will enabled or disable 
 
 ## Visualizer
 
-Each button you can press has a hotkey associated with it.
+Each button you can press has a hotkey associated with it:
 
 - speed up: <kbd>↑</kbd>
 - speed down: <kbd>↓</kbd>
