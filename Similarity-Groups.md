@@ -16,7 +16,7 @@ The solution to this is sim groups.
 
 ## Sim Group Investigation
 
-Let's take the same example as above, so two loadables, one being a `Map` of https://osu.ppy.sh/b/221777 and the other being a `Map Replay` of [mathi](https://osu.ppy.sh/users/5339515/osu) on that same map. If you want to compare only mathi's replay to each of the replays on the map, and nothing more, all you need to do is put them into two separate groups. So switch either the `Map` or `Map Replay` to `Sim Group 2`, while keeping the other at `Sim Group 1`.
+Let's take the same example as above. So two loadables, one being a `Map` of https://osu.ppy.sh/b/221777 and the other being a `Map Replay` of [mathi](https://osu.ppy.sh/users/5339515/osu) on that same map. If you want to compare only mathi's replay to each of the replays on the map, and nothing more, all you need to do is put them into two separate groups. So switch either the `Map` or `Map Replay` to `Sim Group 2`, while keeping the other at `Sim Group 1`.
 
 [[https://i.imgur.com/M1X0ihc.png | width=600px]]
 
