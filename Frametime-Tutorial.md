@@ -6,4 +6,4 @@ Frametime is one of the trickiest statistics of a replay. There are numerous way
 
 For a legitimate play, the graph will most often look like this:
 
-![](https://i.imgur.com/HvrhBCw.png | width=100)
+![](https://i.imgur.com/HvrhBCw.png | width=100px)
