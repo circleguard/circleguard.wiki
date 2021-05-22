@@ -10,7 +10,7 @@ This will give the desired result of comparing mathi's replay against each of th
 
 So, assuming you don't think anybody in the top 50 of the map has stolen a replay from anybody else in the top 50, this is doing more work than it needs to. If you know a bit of math / notation, this is `50 choose 2 = O(n^2)` behavior. That means for `n=51` replays, like we have above (50 for the map + mathi's 1 replay), we do roughly `51^2 = 2601` comparisons. And if there were 100 replays, we would do roughly 10,000 comparisons. 
 
-Circleguard's similarity calculation is fast, but it's not *that* fast. At ten thousand comparisons, you're going to be waiting about 30 seconds for the comparison to finish. And this will very quickly grow worse as you add more than 100 replays.
+Circleguard's similarity calculation is fast, but it's not *that* fast. At ten thousand comparisons, you're going to be waiting about 30 seconds for the comparison to finish. And this will very quickly grow worse as you add more than 51 replays.
 
 The solution to this is sim groups.
 
