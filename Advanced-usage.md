@@ -1,5 +1,3 @@
-# Advanced Usage
-
 The following is a collection of assorted tips and shortcuts for circleguard power users that want to get the most out of circleguard.
 
 ## General
