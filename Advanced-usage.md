@@ -32,6 +32,8 @@ Each button you can press has a hotkey associated with it.
 
 To jump to a specific timestamp in the visualizer, copy that timestamp in milliseconds (so 2 seconds into the replay would be 2000) to your clipboard and paste (<kbd>Ctrl</kbd> + <kbd>V</kbd>) it into the visualizer. This is especially useful when investigating snaps, as you can jump to the timestamp of each snap.
 
+You can scroll with a mouse or trackpad to scrub forwards or backwards in the replay from your current position.
+
 ## Settings
 
 Some advanced settings are worth taking a look at. To access these, go to the Settings tab and click "Open Advanced Settings" at the top. 
