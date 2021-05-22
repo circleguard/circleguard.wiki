@@ -34,7 +34,7 @@ Here's a really crazy one, with about 4 peaks:
 
 [[https://i.imgur.com/oHoVPvj.png | width=600px]]
 
-This isn't an exact science, so it's hard to be certain, but this replay is also legitimatte.. If you "average out" all of the peaks, it's still roughly 16.67.
+This isn't an exact science, so it's hard to be certain, but this replay is also legitimate. If you "average out" all of the peaks, it's still roughly 16.67.
 
 ### High 1-2 peak
 
