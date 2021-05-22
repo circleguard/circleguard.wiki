@@ -46,4 +46,4 @@ If you ignore that first peak, then this replay has roughly the expected frameti
 
 ### Others
 
-This is not a comprehensive list of false positive types. Generally speaking, if a graph doesn't cleanly fit into the type of frametime graph described in the "Timerwaped Frametime Graphs" section, then you should be wary of reporting the user for timewarp, as it's quite possible that it's a false positive.
+This is not a comprehensive list of false positive types. Generally speaking, if a graph doesn't cleanly fit into the type of frametime graph described in the "Timerwaped Frametime Graphs" section, then you should be wary of reporting the user for timewarp. It's quite possible (though not certain) that it's a false positive.
