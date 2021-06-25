@@ -1,6 +1,6 @@
 The frametime of a replay is, simply speaking, the average time between each frame of the replay. A low (< 16) average frametime is indicative of timewarp, but the number itself is not proof; you must *always* look at the frametime graph in addition to the average frametime to determine if the replay in question is timewarped.
 
-Frametime is one of the trickiest statistics of a replay to analyze. There are numerous ways that a low frametime value could be a false positive, so you always need to look at the frametime graph before reporting to ensure that the replay is actually timewarped. This tutorial covers what legitimate, timewarped, and false positive frametime graphs look like.
+Frametime is one of the trickiest statistics of a replay to analyze. There are numerous ways that a low frametime value could be a false positive. This tutorial covers what legitimate, timewarped, and false positive frametime graphs look like.
 
 ## Legitimate Frametime Graphs
 
