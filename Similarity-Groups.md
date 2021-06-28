@@ -22,7 +22,7 @@ Let's take the same example as above. So two loadables, one being a `Map` of htt
 
 Now what circleguard will do is only pair up replays from different groups. So since all the replays on the map are in the same group, none of them will get compared to each other. Since they're all in a different group than mathi's replay, each of them *will* get compared to mathi's replay, like we wanted.
 
-If the first group has `n` replays and the second group has `m` replays, we will make `n*m` comparisons. So in the example above, we have `n=50` and `m=1`, so we will make only 50 comparisons instead of 2601. This is an especially noticeable improvement when you start comparing more than 100 or so total replays.
+If the first group has `n` replays and the second group has `m` replays, we will make `n * m` comparisons. So in the example above, we have `n=50` and `m=1`, so we will make only 50 comparisons instead of 2601. This is an especially noticeable improvement when you start comparing more than 100 or so total replays.
 
 ## When To Use
 
