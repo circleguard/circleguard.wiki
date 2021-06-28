@@ -1,4 +1,4 @@
-The following is a collection of assorted tips and shortcuts, intended for circleguard power users that want to get the most out of circleguard. Casual users may also wish to skim through this page to learn a few convenient shortcuts.
+The following is a collection of assorted tips and shortcuts, intended for power users that want to get the most out of circleguard. Casual users may also wish to skim through this page to learn a few convenient shortcuts.
 
 ## General
 
