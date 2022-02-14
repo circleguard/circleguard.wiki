@@ -1,4 +1,4 @@
-You may find yourself needing to merge two database files. To do so, rename the database you want to keep to "master.db", the database you want to merge into the other database to "slave.db", and put them both in the same directory as this script. This run this script by saving it to a file `merge_cg_db.py` and run `python3 merge_cg_db.py`, or maybe `python merge_cg_db.py`, depending on your python installation.
+You may find yourself needing to merge two database files. To do so, rename the database you want to keep to "master.db", the database you want to merge into the other database to "slave.db", and put them both in the same directory as this script. Then run this script by saving it to a file called `merge_cg_db.py` and run `python3 merge_cg_db.py`, or maybe `python merge_cg_db.py`, depending on your python installation.
 
 ```python
 import sqlite3
